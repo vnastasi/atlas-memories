@@ -16,7 +16,7 @@ commons-imaging = "1.0.0-alpha6"
 
 composeMultiplatform = "1.13.0"
 
-detekt = "2.0.0-alpha.7"
+detekt = "2.0.0-alpha.8"
 
 junit = "6.1.3"
 
